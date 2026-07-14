@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#120F0C">
+<title>El Container Gastro Park | Comida y Tragos en Ciudad Quesada</title>
+<meta name="description" content="Hamburguesas, tacos, birria, casados y antojos, cervezas nacionales, sangría y vino en El Container, el gastro park de Barrio Los Ángeles, Ciudad Quesada. Patio al aire libre para todo público.">
+<link rel="canonical" href="https://brenescanalesalejandro80-ai.github.io/cash-gastro-park/">
+<meta property="og:title" content="El Container Gastro Park | Ciudad Quesada">
+<meta property="og:description" content="Comida callejera, tragos y buen ambiente en un patio de contenedores en Barrio Los Ángeles, Ciudad Quesada.">
+<meta property="og:type" content="restaurant">
+<meta property="og:url" content="https://brenescanalesalejandro80-ai.github.io/cash-gastro-park/">
+<meta property="og:image" content="https://res.cloudinary.com/gevujqro/image/upload/v1784070922/logo_tpcv4h.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%23C1541C'/%3E%3Crect x='16' y='34' width='68' height='40' rx='3' fill='none' stroke='%23F4EEE1' stroke-width='6'/%3E%3Cline x1='30' y1='34' x2='30' y2='74' stroke='%23F4EEE1' stroke-width='4'/%3E%3Cline x1='70' y1='34' x2='70' y2='74' stroke='%23F4EEE1' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="https://res.cloudinary.com/gevujqro/image/upload/v1784070922/logo_tpcv4h.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Allerta+Stencil&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "El Container Gastro Park",
+  "image": "https://brenescanalesalejandro80-ai.github.io/cash-gastro-park/images/image-16.jpeg",
+  "url": "https://brenescanalesalejandro80-ai.github.io/cash-gastro-park/",
+  "telephone": "+50663657780",
+  "servesCuisine": ["Comida callejera", "Costarricense", "Mexicana"],
+  "priceRange": "₡₡",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Barrio Los Ángeles, 1 km norte del hospital, 50 m norte de Parabrisas Johan",
+    "addressLocality": "Ciudad Quesada",
+    "addressRegion": "Alajuela",
+    "addressCountry": "CR"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "11:00",
+    "closes": "21:30"
+  }],
+  "sameAs": ["https://www.instagram.com/container_rest"]
+}
+</script>
+<style>
+  :root{
+    --noche:#120F0C;
+    --panel:#1C1712;
+    --panel-2:#231D16;
+    --oxido:#C1541C;
+    --oxido-light:#E07440;
+    --verde:#1F7A6C;
+    --verde-light:#2FA091;
+    --birria:#8C3220;
+    --birria-light:#B54A30;
+    --acero:#2E5F73;
+    --acero-light:#3E7B94;
+    --mostaza:#E8A63B;
+    --crema:#F5EFE3;
+    --crema-dim:#C4BBA9;
+    --line: rgba(245,239,227,.12);
+
+    --font-display:'Anton', sans-serif;
+    --font-body:'Work Sans', sans-serif;
+    --font-mono:'JetBrains Mono', monospace;
+    --font-stencil:'Allerta Stencil', sans-serif;
+
+    --maxw:1180px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--noche);
+    color:var(--crema);
+    font-family:var(--font-body);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;margin:0;padding:0;}
+  h1,h2,h3{font-family:var(--font-display);text-transform:uppercase;letter-spacing:.01em;margin:0;line-height:1.02;}
+  p{margin:0;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+
+  :focus-visible{outline:3px solid var(--mostaza);outline-offset:3px;border-radius:2px;}
+
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:.78rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--mostaza);
+    display:inline-flex;
+    align-items:center;
+    gap:.5em;
+    margin-bottom:1rem;
+  }
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--mostaza);display:inline-block;}
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:.55em;
+    font-family:var(--font-body);
+    font-weight:700;
+    font-size:.95rem;
+    padding:.85em 1.5em;
+    border-radius:4px;
+    border:2px solid transparent;
+    cursor:pointer;
+    transition:transform .15s ease, background .15s ease, border-color .15s ease;
+    white-space:nowrap;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{background:var(--oxido);color:var(--crema);}
+  .btn-primary:hover{background:var(--oxido-light);}
+  .btn-outline{border-color:var(--crema);color:var(--crema);background:transparent;}
+  .btn-outline:hover{border-color:var(--mostaza);color:var(--mostaza);}
+  .btn-whatsapp{background:var(--verde);color:var(--crema);}
+  .btn-whatsapp:hover{background:var(--verde-light);}
+  .btn-block{width:100%;justify-content:center;}
+  .icon{width:1.1em;height:1.1em;flex:none;}
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(18,15,12,.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:12px 0;
+  }
+  .logo{display:flex;align-items:center;gap:.65rem;}
+  .logo-mark{width:38px;height:38px;flex:none;border-radius:50%;object-fit:cover;border:2px solid var(--oxido);}
+  .logo-text{display:flex;flex-direction:column;line-height:1;}
+  .logo-text .name{font-family:var(--font-display);font-size:1.1rem;letter-spacing:.02em;}
+  .logo-text .tag{font-family:var(--font-mono);font-size:.58rem;letter-spacing:.16em;color:var(--mostaza);}
+
+  .nav-links{display:flex;align-items:center;gap:2rem;}
+  .nav-links a{
+    font-family:var(--font-mono);
+    font-size:.82rem;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    opacity:.85;
+    padding:.3em 0;
+    border-bottom:2px solid transparent;
+  }
+  .nav-links a:hover{opacity:1;border-color:var(--mostaza);}
+  .nav-cta{display:flex;align-items:center;gap:1rem;}
+
+  .nav-toggle{
+    display:none;flex-direction:column;justify-content:center;gap:5px;
+    width:38px;height:38px;background:transparent;border:none;cursor:pointer;
+  }
+  .nav-toggle span{display:block;height:2px;width:100%;background:var(--crema);border-radius:2px;}
+
+  @media (max-width:880px){
+    .nav-links{
+      position:absolute;top:100%;left:0;right:0;
+      flex-direction:column;align-items:flex-start;gap:0;
+      background:var(--noche);
+      border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;
+      transition:max-height .25s ease;
+    }
+    .nav-links.open{max-height:320px;}
+    .nav-links a{width:100%;padding:1rem 24px;border-bottom:1px solid var(--line);}
+    .nav-cta .btn-outline{display:none;}
+    .nav-toggle{display:flex;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{padding:56px 0 60px;position:relative;overflow:hidden;}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:center;}
+  .hero h1{font-size:clamp(2.3rem, 5.2vw, 4rem);margin-bottom:1.2rem;}
+  .hero h1 span{display:block;}
+  .hero h1 .accent{color:var(--oxido-light);}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--crema-dim);max-width:46ch;margin-bottom:2rem;}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:1rem;}
+
+  .hero-visual{position:relative;}
+  .photo-frame{position:relative;border-radius:8px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.5);border:3px solid var(--oxido);}
+  .photo-frame img{width:100%;height:380px;object-fit:cover;}
+  .photo-frame .rivet{position:absolute;width:8px;height:8px;border-radius:50%;background:rgba(0,0,0,.5);border:1px solid rgba(244,238,225,.4);}
+  .photo-frame .rivet.tl{top:10px;left:10px;}
+  .photo-frame .rivet.tr{top:10px;right:10px;}
+  .photo-frame .rivet.bl{bottom:10px;left:10px;}
+  .photo-frame .rivet.br{bottom:10px;right:10px;}
+
+  .spec-plate{
+    position:absolute;left:-18px;bottom:-30px;
+    background:linear-gradient(160deg, var(--panel), var(--noche));
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:1.2rem 1.4rem 1.1rem;
+    max-width:260px;
+    box-shadow:0 20px 40px rgba(0,0,0,.55);
+  }
+  .spec-plate .plate-id{
+    font-family:var(--font-stencil);font-size:.78rem;letter-spacing:.05em;
+    color:var(--mostaza);margin-bottom:.7rem;padding-bottom:.55rem;
+    border-bottom:1px dashed var(--line);
+  }
+  .spec-row{display:flex;justify-content:space-between;gap:1.2rem;font-family:var(--font-mono);font-size:.74rem;padding:.28rem 0;color:var(--crema-dim);}
+  .spec-row b{color:var(--crema);font-weight:600;}
+
+  @media (max-width:880px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-visual{order:-1;max-width:460px;margin:0 auto 2.4rem;}
+    .spec-plate{position:static;margin-top:1rem;max-width:100%;}
+  }
+
+  /* ---------- TRUST STRIP ---------- */
+  .trust-strip{padding:30px 0;background:var(--panel);border-bottom:1px solid var(--line);border-top:1px solid var(--line);}
+  .trust-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.2rem 2rem;}
+  .trust-item{display:flex;align-items:center;gap:.65rem;font-family:var(--font-mono);font-size:.82rem;letter-spacing:.02em;color:var(--crema-dim);}
+  .trust-item .ti-icon{font-size:1.3rem;line-height:1;}
+
+  /* ---------- REVEAL ---------- */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in-view{opacity:1;transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important;}
+  }
+
+  /* ---------- SECTION GENERIC ---------- */
+  section{padding:76px 0;}
+  .section-head{max-width:640px;margin-bottom:2.6rem;}
+  .section-head h2{font-size:clamp(1.9rem,3.6vw,2.8rem);margin-bottom:.9rem;}
+  .section-head p{color:var(--crema-dim);font-size:1.02rem;}
+  section.alt{background:var(--panel);}
+
+  /* ---------- MENU ---------- */
+  .menu-nav{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.6rem;}
+  .pill{
+    display:inline-flex;align-items:center;
+    font-family:var(--font-stencil);font-size:.7rem;letter-spacing:.04em;text-transform:uppercase;
+    padding:.6em 1.15em;border:1.5px solid var(--line);border-radius:100px;color:var(--crema-dim);
+    transition:border-color .15s, color .15s;
+  }
+  .pill::before{content:"";width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:.55em;background:var(--dot,var(--mostaza));}
+  .pill:hover{border-color:var(--mostaza);color:var(--mostaza);}
+
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+  @media (max-width:780px){.menu-grid{grid-template-columns:1fr;}}
+
+  .container-card{
+    position:relative;border-radius:6px;padding:2.2rem 2rem 2rem;
+    box-shadow:inset 0 0 0 2px rgba(0,0,0,.18), 0 16px 34px rgba(0,0,0,.4);
+    color:var(--crema);scroll-margin-top:100px;
+  }
+  .container-card.solid{background-image:repeating-linear-gradient(90deg, rgba(0,0,0,.14) 0, rgba(0,0,0,.14) 2px, transparent 2px, transparent 22px);}
+  .container-card.solid.oxido{background-color:var(--oxido);}
+  .container-card.solid.acero{background-color:var(--acero);}
+  .container-card.dark{background-color:var(--panel-2);border-top:4px solid var(--accent);}
+  .container-card.full{grid-column:1/-1;}
+
+  .container-card .rivet{position:absolute;width:8px;height:8px;border-radius:50%;background:rgba(0,0,0,.35);}
+  .container-card.dark .rivet{background:rgba(244,238,225,.18);}
+  .container-card .rivet.tl{top:10px;left:10px;}
+  .container-card .rivet.tr{top:10px;right:10px;}
+  .container-card .rivet.bl{bottom:10px;left:10px;}
+  .container-card .rivet.br{bottom:10px;right:10px;}
+
+  .container-id{
+    font-family:var(--font-mono);font-size:.68rem;letter-spacing:.08em;
+    display:inline-block;padding:.3em .6em;border-radius:3px;margin-bottom:1rem;
+    background:rgba(0,0,0,.28);
+  }
+  .container-card.dark .container-id{background:var(--accent);color:var(--accent-text,var(--crema));}
+  .container-card h3{font-size:1.4rem;margin-bottom:1.2rem;}
+
+  .menu-items{display:flex;flex-direction:column;gap:1rem;}
+  .menu-items.cols-2{display:grid;grid-template-columns:1fr 1fr;gap:.4rem 1.8rem;}
+  @media (max-width:600px){.menu-items.cols-2{grid-template-columns:1fr;}}
+
+  .menu-item{padding-bottom:1rem;border-bottom:1px solid rgba(0,0,0,.18);}
+  .container-card.dark .menu-item{border-bottom:1px solid var(--line);}
+  .menu-item:last-child{border-bottom:none;padding-bottom:0;}
+  .mi-head{display:flex;align-items:center;gap:.55rem;}
+  .mi-head .emoji{font-size:1.25rem;line-height:1;flex:none;}
+  .mi-head .name{font-weight:700;flex:1;}
+  .mi-head .price{font-family:var(--font-mono);font-size:.76rem;background:rgba(0,0,0,.28);padding:.22em .55em;border-radius:3px;white-space:nowrap;}
+  .container-card.dark .mi-head .price{background:rgba(0,0,0,.35);color:var(--crema-dim);}
+  .menu-item .desc{font-size:.86rem;color:rgba(244,238,225,.85);margin-top:.3rem;margin-left:1.8rem;}
+  .container-card.dark .menu-item .desc{color:var(--crema-dim);}
+
+  .menu-note{margin-top:1.5rem;font-family:var(--font-mono);font-size:.76rem;color:rgba(244,238,225,.8);}
+  .container-card.dark .menu-note{color:var(--crema-dim);}
+
+  /* ---------- AMBIENTE / GALERÍA ---------- */
+  .chips{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem;}
+  .chip{
+    font-family:var(--font-mono);font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;
+    padding:.55em 1.05em;border:1.5px solid var(--mostaza);color:var(--mostaza);border-radius:100px;
+  }
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.85rem;margin-top:2.6rem;}
+  @media (max-width:880px){.gallery-grid{grid-template-columns:repeat(3,1fr);}}
+  @media (max-width:600px){.gallery-grid{grid-template-columns:repeat(2,1fr);}}
+  .gallery-item{padding:0;border:none;background:none;cursor:zoom-in;border-radius:6px;overflow:hidden;aspect-ratio:1/1;}
+  .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+  .gallery-item:hover img{transform:scale(1.07);}
+
+  .lightbox{position:fixed;inset:0;background:rgba(8,7,5,.94);display:flex;align-items:center;justify-content:center;z-index:100;padding:2rem;}
+  .lightbox[hidden]{display:none;}
+  .lightbox img{max-width:100%;max-height:100%;border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,.6);}
+  .lightbox-close{
+    position:absolute;top:20px;right:24px;background:rgba(244,238,225,.1);
+    border:1.5px solid var(--line);color:var(--crema);width:42px;height:42px;
+    border-radius:50%;font-size:1.05rem;cursor:pointer;
+  }
+  .lightbox-close:hover{border-color:var(--mostaza);color:var(--mostaza);}
+
+  .ig-card{
+    display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.6rem;
+    background:linear-gradient(120deg, rgba(193,84,28,.16), rgba(31,122,108,.16));
+    border:1px solid var(--line);border-radius:10px;padding:1.8rem;margin-top:2.6rem;
+  }
+  .ig-thumbs{display:flex;gap:.5rem;}
+  .ig-thumbs img{width:64px;height:64px;object-fit:cover;border-radius:6px;}
+  .ig-handle{font-family:var(--font-display);font-size:clamp(1.4rem,3vw,1.9rem);margin-top:.2rem;}
+  .ig-info p{color:var(--crema-dim);font-size:.9rem;margin:.4rem 0 1rem;max-width:38ch;}
+  @media (max-width:560px){.ig-thumbs img{width:48px;height:48px;}}
+
+  /* ---------- NOSOTROS ---------- */
+  .nosotros-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
+  @media (max-width:880px){.nosotros-grid{grid-template-columns:1fr;}}
+  .feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+  .feature-item.photo{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:4/3;}
+  .feature-item.photo img{width:100%;height:100%;object-fit:cover;filter:brightness(.5);}
+  .feature-item.photo .label-overlay{position:absolute;left:0;right:0;bottom:0;padding:1rem;background:linear-gradient(0deg, rgba(0,0,0,.8), transparent 90%);}
+  .feature-item .label{font-weight:700;display:block;margin-bottom:.15rem;}
+  .feature-item .sub{font-size:.83rem;color:var(--crema-dim);}
+
+  /* ---------- CONTACTO ---------- */
+  .contacto-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:3rem;align-items:start;}
+  @media (max-width:880px){.contacto-grid{grid-template-columns:1fr;}}
+
+  .info-card{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel);}
+  .info-row{display:flex;gap:1rem;align-items:flex-start;padding:1.25rem 1.5rem;border-bottom:1px solid var(--line);}
+  .info-row:last-of-type{border-bottom:none;}
+  .info-row .icon{width:22px;height:22px;color:var(--mostaza);margin-top:.15rem;}
+  .info-row .label{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--crema-dim);display:block;margin-bottom:.2rem;}
+  .info-row .value{font-weight:600;}
+  .info-actions{display:flex;gap:.7rem;flex-wrap:wrap;padding:1.25rem 1.5rem;}
+  .map-embed{width:100%;height:250px;border:0;filter:grayscale(.3) contrast(1.05);display:block;}
+
+  form{display:flex;flex-direction:column;gap:1.1rem;}
+  .field{display:flex;flex-direction:column;gap:.4rem;}
+  .field label{font-family:var(--font-mono);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--crema-dim);}
+  .field input,.field textarea{
+    background:var(--panel);border:1.5px solid var(--line);border-radius:5px;padding:.85em 1em;
+    color:var(--crema);font-family:var(--font-body);font-size:1rem;
+  }
+  .field input:focus,.field textarea:focus{border-color:var(--mostaza);}
+  .field textarea{resize:vertical;min-height:110px;}
+  .form-note{font-size:.8rem;color:var(--crema-dim);}
+
+  /* ---------- FLOATING WHATSAPP ---------- */
+  .float-wa{
+    position:fixed;right:22px;bottom:22px;z-index:60;width:56px;height:56px;border-radius:50%;
+    background:var(--verde);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.45);
+  }
+  .float-wa:hover{background:var(--verde-light);}
+  .float-wa .icon{width:26px;height:26px;color:var(--crema);}
+
+  /* ---------- FOOTER ---------- */
+  footer{border-top:1px solid var(--line);padding:40px 0 100px;}
+  .footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;}
+  .footer-links{display:flex;gap:1.5rem;flex-wrap:wrap;}
+  .footer-links a{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.05em;opacity:.8;}
+  .footer-links a:hover{opacity:1;color:var(--mostaza);}
+  .footer-bottom{margin-top:1.8rem;font-family:var(--font-mono);font-size:.72rem;color:var(--crema-dim);}
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top">
+      <img class="logo-mark" src="https://res.cloudinary.com/gevujqro/image/upload/v1784070922/logo_tpcv4h.jpg" alt="Logo El Container">
+      <span class="logo-text">
+        <span class="name">EL CONTAINER</span>
+        <span class="tag">CASH GASTRO PARK</span>
+      </span>
+    </a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#ambiente">Ambiente</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a class="btn btn-outline" href="#contacto">Cómo llegar</a>
+      <a class="btn btn-whatsapp" href="https://wa.me/50663657780" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        WhatsApp
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<div id="top"></div>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Gastro Park · Barrio Los Ángeles · Ciudad Quesada</div>
+      <h1>
+        <span>SE COME BIEN.</span>
+        <span>SE BEBE MEJOR.</span>
+        <span class="accent">SE COMPARTE SIEMPRE.</span>
+      </h1>
+      <p class="lead">Hamburguesas, tacos, birria y casados recién hechos, cervezas bien frías y sangría de la casa — todo en un solo lugar.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#menu">Ver el menú</a>
+        <a class="btn btn-whatsapp" href="https://wa.me/50663657780?text=Hola%2C%20quiero%20ver%20el%20men%C3%BA%20de%20hoy%20en%20El%20Container." target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="photo-frame">
+        <img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070922/logo_tpcv4h.jpg" alt="Ambiente nocturno en el patio de El Container" loading="eager">
+        <span class="rivet tl"></span><span class="rivet tr"></span><span class="rivet bl"></span><span class="rivet br"></span>
+      </div>
+      <div class="spec-plate">
+        <div class="plate-id">· GASTRO PARK</div>
+        <div class="spec-row"><span>Público</span><b>Todas las edades</b></div>
+        <div class="spec-row"><span>Ubicación</span><b>Barrio los Ángeles</b></div>
+        <div class="spec-row"><span>Servicio</span><b>Cocina</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRUST STRIP ================= -->
+<section class="trust-strip">
+  <div class="wrap trust-grid reveal">
+    <div class="trust-item"><span class="ti-icon">🌮</span><span>Sabor Guanacasteco</span></div>
+    <div class="trust-item"><span class="ti-icon">✨</span><span>Experiencia unica</span></div>
+    <div class="trust-item"><span class="ti-icon">🥗</span><span>Ingredientes frescos</span></div>
+    <div class="trust-item"><span class="ti-icon">🎶</span><span>Ambiente tranquilo</span></div>
+  </div>
+</section>
+
+<!-- ================= MENU ================= -->
+<section id="menu">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"> · Menú</div>
+      <h2>Lo que se cocina en el patio</h2>
+      <p>Todo el menú, con precios en colones. Elegí una categoría o bajá para verlo completo.</p>
+    </div>
+
+    <div class="menu-nav reveal">
+      <a class="pill" style="--dot:var(--oxido)" href="#cat-burgers">Hamburguesas</a>
+      <a class="pill" style="--dot:var(--birria)" href="#cat-tacos">Tacos &amp; birria</a>
+      <a class="pill" style="--dot:var(--verde)" href="#cat-fuertes">Platos fuertes</a>
+      <a class="pill" style="--dot:var(--mostaza)" href="#cat-antojos">Para picar</a>
+    </div>
+
+    <div class="menu-grid">
+
+      <!-- Hamburguesas -->
+      <div class="container-card solid oxido reveal" id="cat-burgers">
+        <span class="rivet tl"></span><span class="rivet tr"></span><span class="rivet bl"></span><span class="rivet br"></span>
+        <div class="container-id"> · </div>
+        <h3>Hamburguesas</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍔</span><span class="name">Burger Cash Carne</span><span class="price">₡4 500</span></div>
+            <p class="desc">Carne, queso, jamón, tomate, lechuga y cebolla.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍔</span><span class="name">Burger Cash Pollo</span><span class="price">₡4 500</span></div>
+            <p class="desc">Pollo, queso, jamón, tomate, lechuga y cebolla.</p>
+          </div>
+        </div>
+        <div class="menu-note">Ambas se sirven con papas fritas.</div>
+      </div>
+
+      <!-- Tacos & Birria -->
+      <div class="container-card dark reveal" id="cat-tacos" style="--accent:var(--birria); --accent-text:var(--crema);">
+        <span class="rivet tl"></span><span class="rivet tr"></span><span class="rivet bl"></span><span class="rivet br"></span>
+        <div class="container-id"> · </div>
+        <h3>Tacos &amp; birria</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🌮</span><span class="name">Tacos Los 3 Mosqueteros</span><span class="price">₡4 900</span></div>
+            <p class="desc">Tortilla de maíz con carne, pollo y pescado, más chimichurri.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🌮</span><span class="name">Tacos de alambre</span><span class="price">₡4 000</span></div>
+            <p class="desc">Con yuca frita y chimichurri.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍲</span><span class="name">Tacos de birria</span><span class="price">4×₡4 500</span></div>
+            <p class="desc">Carne mechada, queso, cebolla, culantro y caldo de birria. También 8× ₡7 500 y 10× ₡9 500.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🧀</span><span class="name">Quesabirria</span><span class="price">₡4 600</span></div>
+            <p class="desc">Carne mechada y queso, servida con su caldo para mojar.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Platos fuertes -->
+      <div class="container-card dark reveal" id="cat-fuertes" style="--accent:var(--verde); --accent-text:var(--crema);">
+        <span class="rivet tl"></span><span class="rivet tr"></span><span class="rivet bl"></span><span class="rivet br"></span>
+        <div class="container-id"> · PLATO FUERTE</div>
+        <h3>Platos fuertes</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍚</span><span class="name">Guana Chifri</span><span class="price">₡3 800</span></div>
+            <p class="desc">Arroz, frijol grande, pico de gallo, chicharrón y aguacate.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🥗</span><span class="name">Ensalada de la casa</span><span class="price">₡4 000</span></div>
+            <p class="desc">A elegir con pollo o pescado.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍗</span><span class="name">Gordon Blue</span><span class="price">₡5 000</span></div>
+            <p class="desc">Con 2 acompañamientos: puré, ensalada, papas fritas o arroz.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍽️</span><span class="name">Casado</span><span class="price">₡4 900</span></div>
+            <p class="desc">Carne, pollo o pescado con arroz, frijoles, ensalada, plátano, picadillo y fresco.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍛</span><span class="name">Arroz con pollo</span><span class="price">₡4 600</span></div>
+            <p class="desc">Servido con papas fritas y ensalada.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍝</span><span class="name">Pasta Alfredo</span><span class="price">₡4 800</span></div>
+            <p class="desc">Pasta en salsa blanca con pollo.</p>
+          </div>
+        </div>
+      </div>
+          </div>
+         
+        <div class="menu-note">Precios y disponibilidad actualizados en el local o por WhatsApp.</div>
+      </div>
+
+      <!-- Para picar / Antojos -->
+      <div class="container-card dark full reveal" id="cat-antojos" style="--accent:var(--mostaza); --accent-text:var(--noche);">
+        <span class="rivet tl"></span><span class="rivet tr"></span><span class="rivet bl"></span><span class="rivet br"></span>
+        <div class="container-id"> · PARA COMPARTIR</div>
+        <h3>Para picar</h3>
+        <div class="menu-items cols-2">
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍌</span><span class="name">Patacones</span><span class="price">₡3 800</span></div>
+            <p class="desc">Con carne o pollo, frijoles, queso y pico de gallo.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍗</span><span class="name">Dedos de pollo o pescado</span><span class="price">₡3 800</span></div>
+            <p class="desc">Con papas fritas y salsas.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🧀</span><span class="name">Nachos</span><span class="price">₡3 800</span></div>
+            <p class="desc">Tortillas tostadas, frijoles, pico de gallo, queso y carne o pollo.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍟</span><span class="name">Papas El Container</span><span class="price">₡3 800</span></div>
+            <p class="desc">Papas, frijoles, cheddar, queso pizzero, pico de gallo y carne, pollo o chicharrón.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🫓</span><span class="name">Quesadilla</span><span class="price">₡4 000</span></div>
+            <p class="desc">Con carne, pollo o chicharrón.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🌭</span><span class="name">Gallos arreglados</span><span class="price">₡2 400</span></div>
+            <p class="desc">Salchichón, repollo y pico de gallo.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🥟</span><span class="name">Empanada arreglada</span><span class="price">₡2 400</span></div>
+            <p class="desc">Pinto con chicharrón, carne o pollo.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🌭</span><span class="name">Salchipapas</span><span class="price">₡2 500</span></div>
+            <p class="desc">Papas y salchichas.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🧀</span><span class="name">Dedos de queso</span><span class="price">₡3 000</span></div>
+            <p class="desc">Con salsa especial de la casa.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍟</span><span class="name">Orden de papas</span><span class="price">₡1 500</span></div>
+            <p class="desc">Con salsas al gusto.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🥟</span><span class="name">Empanada sencilla</span><span class="price">₡1 600</span></div>
+            <p class="desc">Carne o pollo.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🍗</span><span class="name">Palomitas de pollo</span><span class="price">₡4 000</span></div>
+            <p class="desc">Con papas fritas.</p>
+          </div>
+          <div class="menu-item">
+            <div class="mi-head"><span class="emoji">🎉</span><span class="name">Surtida Cash</span><span class="price">₡13 800</span></div>
+            <p class="desc">Aros de cebolla, palomitas de pollo, papas fritas, chicharrones, yuca frita, dedos de pollo o pescado, tortilla y pico de gallo. Para compartir.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= AMBIENTE / GALERÍA ================= -->
+<section id="ambiente" class="alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"> · Ambiente</div>
+      <h2>Un patio para todos</h2>
+      <p>Familias, amigos, parejas y grupos grandes encuentran mesa en El Container. Luces cálidas, música y aire libre, directo desde el patio.</p>
+      <div class="chips">
+        <span class="chip">Todo público</span>
+        <span class="chip">Terraza al aire libre</span>
+        <span class="chip">Mesas compartidas</span>
+        <span class="chip">Buena música</span>
+      </div>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070922/image-menu_j2eajd.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070922/image-menu_j2eajd.jpg" alt="Platillo de El Container" loading="lazy"></button>
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070919/image-3_fh7kql.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070919/image-3_fh7kql.jpg" alt="Platillo de El Container" loading="lazy"></button>
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070919/image-4_zxtvdx.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070919/image-4_zxtvdx.jpg" alt="Platillo de El Container" loading="lazy"></button>
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-5_tfnnrv.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-5_tfnnrv.jpg" alt="Platillo de El Container" loading="lazy"></button>
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-6_x44ig8.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-6_x44ig8.jpg" alt="Platillo de El Container" loading="lazy"></button>
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-7_mhklq5.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-7_mhklq5.jpg" alt="Platillo de El Container" loading="lazy"></button>
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-8_ndxkxk.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-8_ndxkxk.jpg" alt="Platillo de El Container" loading="lazy"></button>
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070919/image-9_llhxlp.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070919/image-9_llhxlp.jpg" alt="Platillo de El Container" loading="lazy"></button>
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070919/image-10_efjhw5.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070919/image-10_efjhw5.jpg" alt="Platillo de El Container" loading="lazy"></button>
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-11_diolrr.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-11_diolrr.jpg" alt="Platillo de El Container" loading="lazy"></button>
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-12_mrqw3s.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-12_mrqw3s.jpg" alt="Platillo de El Container" loading="lazy"></button>
+      <button class="gallery-item" data-full="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-13_a0k56g.jpg"><img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-13_a0k56g.jpg" alt="Platillo de El Container" loading="lazy"></button>
+    </div>
+
+    <div class="ig-card reveal">
+      <div class="ig-thumbs" aria-hidden="true">
+        <img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070922/logo_tpcv4h.jpg" alt="">
+        <img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070921/image-19_syx6eo.jpg" alt="">
+        <img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070922/image-23_u10duo.jpg" alt="">
+        <img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070921/image-24_dbfn0n.jpg" alt="">
+      </div>
+      <div class="ig-info">
+        <div class="eyebrow" style="margin-bottom:.3rem;">Síguenos en Instagram</div>
+        <div class="ig-handle">@container_rest</div>
+        <p>Promos, menú del día y eventos en vivo se anuncian primero en Instagram.</p>
+        <a class="btn btn-primary" href="https://www.instagram.com/container_rest" target="_blank" rel="noopener">Ver Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NOSOTROS ================= -->
+<section id="nosotros">
+  <div class="wrap nosotros-grid">
+    <div class="reveal">
+      <div class="eyebrow"> · Nosotros</div>
+      <h2>El concepto</h2>
+      <p style="color:var(--crema-dim); margin-top:1rem; max-width:52ch;">El Container es un gastro park armado con contenedores marítimos reacondicionados en Barrio Los Ángeles, Ciudad Quesada. La idea es simple: juntar comida callejera, tragos fríos y espacio de sobra para quedarse. Un lugar para comer algo rápido, tomarse una cerveza o pasar la tarde completa con amigos.</p>
+    </div>
+    <div class="feature-grid reveal">
+      <div class="feature-item photo">
+        <img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070922/image-25_sfrqeg.jpg" alt="Variedad de platillos en El Container" loading="lazy">
+        <div class="label-overlay"><span class="label">Variedad</span><span class="sub">Hamburguesas, tacos, casados y papas</span></div>
+      </div>
+      <div class="feature-item photo">
+        <img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070920/image-14_laeaee.jpg" alt="Patio al aire libre de El Container" loading="lazy">
+        <div class="label-overlay"><span class="label">Aire libre</span><span class="sub">Patio abierto con luces cálidas</span></div>
+      </div>
+      <div class="feature-item photo">
+        <img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070921/image-15_dzt3cb.jpg" alt="Familias y grupos en El Container" loading="lazy">
+        <div class="label-overlay"><span class="label">Todo público</span><span class="sub">Familias, amigos y grupos grandes</span></div>
+      </div>
+      <div class="feature-item photo">
+        <img src="https://res.cloudinary.com/gevujqro/image/upload/v1784070921/image-17_qswuon.jpg" alt="Mesas compartidas en El Container" loading="lazy">
+        <div class="label-overlay"><span class="label">Comunidad</span><span class="sub">Mesas compartidas y buena música</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section id="contacto" class="alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow"> · Contacto</div>
+      <h2>Visitanos</h2>
+      <p>Te esperamos en Barrio Los Ángeles, Ciudad Quesada. Escribinos o pasá directamente.</p>
+    </div>
+
+    <div class="contacto-grid">
+      <div class="reveal">
+        <div class="info-card">
+          <div class="info-row">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span><span class="label">Ubicación</span><span class="value">Barrio Los Ángeles, Ciudad Quesada — 1 km al norte del hospital y 50 m norte de Parabrisas Johan.</span></span>
+          </div>
+          <div class="info-row">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            <span><span class="label">Horario</span><span class="value">Lunes a sábado, 11:00 a. m. – 9:30 p. m.</span></span>
+          </div>
+          <div class="info-row">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .36 1.98.68 2.92a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.16-1.16a2 2 0 0 1 2.11-.45c.94.32 1.92.55 2.92.68A2 2 0 0 1 22 16.92z"/></svg>
+            <span><span class="label">Teléfono / WhatsApp</span><span class="value">+506 6365 7780</span></span>
+          </div>
+          <div class="info-row">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            <span><span class="label">Pagos</span><span class="value">Sinpe Móvil,Tarjeta y Efectivo </span></span>
+          </div>
+          <div class="info-actions">
+            <a class="btn btn-whatsapp" href="https://wa.me/50663657780" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+            <a class="btn btn-outline" href="https://maps.app.goo.gl/qkspuMHMZomrSAkH9" target="_blank" rel="noopener">Cómo llegar</a>
+            <a class="btn btn-outline" href="https://www.instagram.com/container_rest" target="_blank" rel="noopener">Instagram</a>
+          </div>
+          <iframe class="map-embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Barrio+Los+%C3%81ngeles,+Ciudad+Quesada,+Costa+Rica&output=embed"
+            title="Mapa - El Container, Barrio Los Ángeles, Ciudad Quesada"></iframe>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <form id="contact-form">
+          <div class="field">
+            <label for="cf-name">Nombre</label>
+            <input type="text" id="cf-name" name="name" required placeholder="Tu nombre">
+          </div>
+          <div class="field">
+            <label for="cf-phone">WhatsApp / Teléfono (opcional)</label>
+            <input type="tel" id="cf-phone" name="phone" placeholder="8888 8888">
+          </div>
+          <div class="field">
+            <label for="cf-message">Mensaje</label>
+            <textarea id="cf-message" name="message" required placeholder="Reserva de mesa, evento privado, consulta..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-whatsapp btn-block">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Enviar por WhatsApp
+          </button>
+          <p class="form-note">Al enviar, se abre WhatsApp con tu mensaje listo para mandarnos.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <a class="logo" href="#top">
+        <img class="logo-mark" src="https://res.cloudinary.com/gevujqro/image/upload/v1784070922/logo_tpcv4h.jpg"
+          <span class="tag">CASH GASTRO PARK</span>
+        </span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#ambiente">Ambiente</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="https://www.instagram.com/container_rest" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">© <span id="year"></span> El Container Gastro Park · Barrio Los Ángeles, Ciudad Quesada, Costa Rica</div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/50663657780" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+</a>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar imagen">✕</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<script>
+  // Mobile nav toggle
+  const navToggle = document.getElementById('nav-toggle');
+  const navLinks = document.getElementById('nav-links');
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window && !prefersReduced) {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => obs.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in-view'));
+  }
+
+  // Gallery lightbox
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxClose = document.getElementById('lightbox-close');
+  document.querySelectorAll('.gallery-item').forEach(btn => {
+    btn.addEventListener('click', () => {
+      lightboxImg.src = btn.dataset.full;
+      lightboxImg.alt = btn.querySelector('img').alt;
+      lightbox.hidden = false;
+      lightboxClose.focus();
+    });
+  });
+  function closeLightbox(){ lightbox.hidden = true; lightboxImg.src = ''; }
+  lightboxClose.addEventListener('click', closeLightbox);
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lightbox.hidden) closeLightbox(); });
+
+  // Contact form -> WhatsApp
+  const form = document.getElementById('contact-form');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const name = document.getElementById('cf-name').value.trim();
+    const phone = document.getElementById('cf-phone').value.trim();
+    const message = document.getElementById('cf-message').value.trim();
+    let text = 'Hola, soy ' + name + '.';
+    if (phone) text += ' Mi WhatsApp/Teléfono es ' + phone + '.';
+    if (message) text += ' ' + message;
+    const url = 'https://wa.me/50663657780?text=' + encodeURIComponent(text);
+    window.open(url, '_blank', 'noopener');
+  });
+
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
